@@ -25,13 +25,19 @@
 
 ## Estado
 - Publicado en Netlify. Versión 2.0.
-- Rama actual: `libros-y-vision` (portadas de libros y nuevo objetivo).
+- Rama actual: `main`.
+- 2026-12: foto de perfil en el Hero (PR #8). En Proyectos, JT Rent sustituido por SIFT,
+  con imágenes de SIFT y Benitek (PR #9).
 
 ## Decisiones aprobadas
 - 2026-11: web estática con Next.js en Netlify, bilingüe ES/EN, blog en Markdown.
+- 2026-12: JT Rent se retira del portfolio; SIFT se muestra como web para cliente, en desarrollo y sin enlace.
 
 ## Tareas pendientes
-- Por definir.
+- Actualizar el texto y las tecnologías de Benitek: el portfolio dice «diseño y desarrollo web»,
+  pero benitek.es ahora ofrece asistentes con IA. POR CONFIRMAR: descripción de Benito.
+- Corregir la vulnerabilidad de seguridad de Next.js que avisa `next build`.
+- Añadir el enlace de SIFT cuando tenga dominio.
 
 ## Próximo paso
-- Por definir.
+- Definir el nuevo texto de Benitek.
