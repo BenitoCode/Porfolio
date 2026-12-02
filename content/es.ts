@@ -204,23 +204,22 @@ export const es: SiteContent = {
         tech: tech.benitek,
         url: "https://benitek.es/",
         urlLabel: "Visitar benitek.es",
-        image: null, // Captura 21:8 (2100 × 800 px) en /img/proyectos/benitek.webp
+        image: { src: "/img/proyectos/benitek.webp", alt: "Portada de benitek.es: «Tu negocio contesta solo»" },
         wide: true,
       },
       {
-        id: "jt-rent",
+        id: "sift",
         visible: true,
         kind: "cliente",
         label: "Web para cliente",
-        name: "JT Rent",
-        status: "publicado",
+        name: "SIFT",
+        status: "desarrollo",
         summary:
-          "Web para una empresa de alquiler de motos y scooters en Málaga. Los clientes consultan modelos y precios y reservan por WhatsApp.",
+          "Web para SIFT (Espacios Libres de Móviles), que lleva a los colegios fundas para el móvil y un programa educativo sobre el uso consciente de la tecnología. Está pensada para que un centro entienda la propuesta y pida información.",
         role: "Diseño y desarrollo web",
-        tech: tech.jtRent,
-        url: "https://jt-rent.com/",
-        urlLabel: "Visitar jt-rent.com",
-        image: null, // POR CONFIRMAR: permiso del cliente para mostrar capturas (16:9)
+        tech: tech.sift,
+        url: null,
+        image: { src: "/img/proyectos/sift.webp", alt: "Alumnos atentos en un aula, imagen principal de la web de SIFT" },
       },
     ],
     nextSlot: {

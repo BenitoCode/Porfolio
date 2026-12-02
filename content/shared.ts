@@ -17,5 +17,5 @@ export const person = {
 /* Tecnologías verificadas en el código de cada proyecto. */
 export const tech = {
   benitek: ["HTML", "CSS", "JavaScript"],
-  jtRent: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Hostinger"],
+  sift: ["HTML", "CSS", "JavaScript", "Node.js"],
 };
