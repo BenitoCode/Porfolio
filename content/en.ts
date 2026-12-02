@@ -64,7 +64,7 @@ export const en: SiteContent = {
     version: "Málaga · version 2026 · under construction",
     greeting: ["Hi,", "I'm Benito"],
     subtitle: "Developer, entrepreneur and someone who never stops learning and building.",
-    photo: null,
+    photo: { src: "/img/benito.webp", alt: "Portrait of Benito Gallardo" },
     now: "Building Benitek and learning how to run a business.",
   },
 

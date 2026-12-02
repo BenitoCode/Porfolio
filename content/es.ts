@@ -71,7 +71,7 @@ export const es: SiteContent = {
     greeting: ["Hola,", "soy Benito"],
     subtitle: "Desarrollador, emprendedor y una persona que nunca deja de aprender y construir.",
     /* Retrato vertical 4:5 (1200 × 1500 px, .webp). Mientras sea null se muestra la inicial. */
-    photo: null,
+    photo: { src: "/img/benito.webp", alt: "Retrato de Benito Gallardo" },
     now: "Construyendo Benitek y aprendiendo a llevar un negocio.",
   },
 
